@@ -1,0 +1,5 @@
+Field,Precision,Recall,F1_Score,Accuracy
+Case_Title,1.0,0.8,0.889,0.8
+Date,1.0,1.0,1.0,1.0
+Parties,1.0,1.0,1.0,1.0
+Sections_Cited,1.0,0.8,0.889,0.8
